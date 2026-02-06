@@ -89,33 +89,33 @@ make
 
 #### Basic Commands
 ```bash
-ameya@ameya-hp:~> pwd
-/home/ameya/Posix-Shell
+sunil-jadaun@ubuntu:~$ pwd
+/home/sunil-jadaun/Posix-Shell
 
-ameya@ameya-hp:~> echo "Hello World"
+sunil-jadaun@ubuntu:~$ echo "Hello World"
 "Hello World"
 
-ameya@ameya-hp:~> ls -la
+sunil-jadaun@ubuntu:~$ ls -la
 total 64
-drwxrwxr-x 5 ameya ameya 4096 Sep 04 18:30 .
-drwxrwxr-x 8 ameya ameya 4096 Sep 04 18:30 ..
--rw-rw-r-- 1 ameya ameya 1024 Sep 04 18:30 README.md
+drwxrwxr-x 5 sunil sunil 4096 Sep 04 18:30 .
+drwxrwxr-x 8 sunil sunil 4096 Sep 04 18:30 ..
+-rw-rw-r-- 1 sunil sunil 1024 Sep 04 18:30 README.md
 ```
 
 #### Command Chaining
 ```bash
-ameya@ameya-hp:~> pwd; ls; echo "Done"
-/home/ameya/Posix-Shell
+sunil-jadaun@ubuntu:~$ pwd; ls; echo "Done"
+/home/sunil-jadaun/Posix-Shell
 file1.txt  file2.txt  directory/
 Done
 ```
 
 #### Background Processes
 ```bash
-ameya@ameya-hp:~> sleep 10 &
+sunil-jadaun@ubuntu:~$ sleep 10 &
 Background process started with PID: 12345
 
-ameya@ameya-hp:~> pinfo 12345
+sunil-jadaun@ubuntu:~$ pinfo 12345
 Process Status -- S
 memory -- 2048 {Virtual Memory}
 Executable Path -- /usr/bin/sleep
@@ -123,18 +123,18 @@ Executable Path -- /usr/bin/sleep
 
 #### I/O Redirection
 ```bash
-ameya@ameya-hp:~> echo "Hello" > output.txt
-ameya@ameya-hp:~> cat < output.txt
+sunil-jadaun@ubuntu:~$ echo "Hello" > output.txt
+sunil-jadaun@ubuntu:~$ cat < output.txt
 Hello
-ameya@ameya-hp:~> echo "World" >> output.txt
+sunil-jadaun@ubuntu:~$ echo "World" >> output.txt
 ```
 
 #### Pipelines
 ```bash
-ameya@ameya-hp:~> cat file.txt | grep "pattern" | wc -l
+sunil-jadaun@ubuntu:~$ cat file.txt | grep "pattern" | wc -l
 5
 
-ameya@ameya-hp:~> ls -l | grep "txt" > text_files.txt
+sunil-jadaun@ubuntu:~$ ls -l | grep "txt" > text_files.txt
 ```
 
 ## 🛠️ Technical Implementation
@@ -196,4 +196,4 @@ The shell has been extensively tested with:
 
 ## 👤 Author
 
-**Ameya Purohit**
+**Sunil Kumar**
